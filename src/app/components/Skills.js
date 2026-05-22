@@ -2,25 +2,46 @@ import { portfolioData } from "../data/portfolio";
 
 export default function Skills() {
     return (
-        <section className="py-24 px-6 max-w-5xl mx-auto">
-            <h2 className="text-3xl font-medium text-slate-100 mb-2">
-                Skills
-            </h2>
+        <section className="py-28 px-6 max-w-6xl mx-auto">
 
-            <p className="text-slate-500 text-sm mb-12">
-                Technologies I work with
-            </p>
+            <div className="text-center mb-14">
+                <h2 className="text-4xl font-bold text-white">
+                    Skills & Technologies
+                </h2>
 
-            <div className="flex flex-wrap gap-4">
+                <p className="text-slate-400 mt-4">
+                    Technologies I use to build scalable applications
+                </p>
+            </div>
+
+            <div className="flex flex-wrap justify-center gap-4">
+
                 {portfolioData.skills.map((skill, i) => (
+
                     <div
                         key={i}
-                        className="px-5 py-3 rounded-xl bg-white/[0.03] border border-white/[0.06] text-slate-300 hover:border-violet-500/20 transition-colors"
+                        className="
+                        px-6 py-3
+                        bg-white/[0.03]
+                        border border-white/10
+                        rounded-full
+                        text-slate-300
+                        hover:border-violet-500
+                        hover:bg-violet-500/10
+                        hover:text-violet-300
+                        hover:scale-105
+                        transition-all
+                        duration-300
+                        cursor-pointer
+                        "
                     >
                         {skill}
                     </div>
+
                 ))}
+
             </div>
+
         </section>
     );
 }
